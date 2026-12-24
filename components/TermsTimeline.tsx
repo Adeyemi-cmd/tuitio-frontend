@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect, useState } from "react";
 import type { Term } from "@/lib/api";
 import { TERM_STATUS_LABEL, TERM_STATUS_STYLE, formatTimestamp } from "@/lib/format";
